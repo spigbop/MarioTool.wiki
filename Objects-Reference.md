@@ -1,5 +1,3 @@
-# Objects Reference
-
 Entries:
 
 - [🧠 "AI"s](#-ais)
