@@ -41,7 +41,7 @@ Removes the object and spawns a fall effect along with a star effect when the ob
 |-|-|
 |generic_defeat(cause, speed)|Kills the object.|
 
-#### Events (Called on the parent node)
+#### Events
 |Function|Description|
 |-|-|
 |on_death(cause, speed)|Called after death effects are played but before the object is deleted. Use `queue_free()` at the end to remove.|
@@ -70,7 +70,7 @@ Makes parent move horizontally.
 |spawn()|Starts the AI process.|
 |turn()|Turns the object around.|
 
-#### Events (Called on the parent node)
+#### Events
 |Function|Description|
 |-|-|
 |on_turn()|Called when the object turns|
@@ -84,3 +84,8 @@ Makes parent move horizontally.
 |Variable|Default|Description|
 |-|-|-|
 |Bouncebox Name|`bounce`|Finds the element of type `Area2D` named as this variable. When the area collides the object bounces. Best suited to cover the object.|
+
+#### Events
+|Function|Description|
+|-|-|
+|on_bounce()|Called when the object bounces.|
