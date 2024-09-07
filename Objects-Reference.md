@@ -87,3 +87,21 @@ Makes parent move horizontally.
 |Function|Description|
 |-|-|
 |on_bounce()|Called when the object bounces.|
+
+---
+
+---
+
+## Player
+📂 res://scenes/objects/player.gd
+
+### Signals
+
+|Name|Description|
+|--------|--------|
+|just_ran_or_fired|Called when the player presses the RUN/FIRE action.|
+|just_jumped|Called when the player presses the JUMP action.|
+|just_ducked|Called when the player presses the DOWN action.|
+|just_got_up|Called when the player releases the DOWN action.|
+|got_hit|Called when the player recieves damage.|
+|powered_up|Called when the player powerups up. This does not include same powerup grabs|
