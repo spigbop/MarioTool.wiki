@@ -3,7 +3,7 @@ Entries:
 - [🧠 "AI"s](#-ais)
 - [😈 Enemies](#-enemies) WIP
 - [🍄 Powerups](#-powerups) WIP
-- [🔧 Player (Mario & Luigi)](#-player) WIP
+- [🕹️ Player (Mario & Luigi)](#-player) WIP
 
 ---
 
@@ -92,7 +92,7 @@ Makes parent move horizontally.
 
 ---
 
-## Player
+## 🕹️ Player
 📂 res://scenes/objects/player.gd
 
 ### Signals
