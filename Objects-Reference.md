@@ -3,7 +3,7 @@ Entries:
 - [🧠 "AI"s](#-ais)
 - [😈 Enemies](#-enemies) WIP
 - [🍄 Powerups](#-powerups) WIP
-- [🕹️ Player (Mario & Luigi)](#-player) WIP
+- [🕹️ Player (Mario & Luigi)](#%EF%B8%8F-player) WIP
 
 ---
 
