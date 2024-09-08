@@ -1,5 +1,7 @@
 # Welcome to the MarioTool wiki!
 
+The wiki is currently a work in progress.
+
 ## Entries
 
 - [Tiles](https://github.com/spigbop/MarioTool/wiki/Tiles-Reference) WIP
