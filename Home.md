@@ -1,6 +1,6 @@
 # Welcome to the MarioTool wiki!
 
-## Entries:
+## Entries
 
 - [🏔️ Tiles](https://github.com/spigbop/MarioTool/wiki/Tiles-Reference) WIP
 - [🍄 Objects](https://github.com/spigbop/MarioTool/wiki/Objects-Reference)
