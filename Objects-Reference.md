@@ -89,6 +89,31 @@ Makes things bounce. Fireballs, star powerups and various projectiles all use th
 |Function|Description|
 |-|-|
 |on_bounce()|Called when the object bounces.|
+|on_first_bounce()|Called when the object first bounces.|
+
+### 🥾 Stompable AI
+📂 res://scenes/objects/ai/stompable.gd
+
+Checks for generic player contact. Most Mario Bros. enemies respond to stomps, so stomping and player hurting are not separate AIs.
+
+#### Properties & Variables
+|Variable|Default|Description
+|-|-|-|
+|Hitbox Name|`hitbox`|Finds the element of type `Area2D` named as this variable. When the area collides the object sends functions to the parent node. Finds the `shape_offset` from the hitbox.|
+|Force Jump|Yes|Forces a jump to the stomper when this object is stomped.|
+|Autostart|No|Automatically spawns the AI when object is ready.|
+
+#### Functions
+|Functions|Description|
+|-|-|
+|spawn()|Starts the AI process.|
+
+#### Events
+|Functions|Description|
+|-|-|
+|on_stomp()|Called on the parent node when the object is stomped (contacted from air) by a `stomper` (a player)|
+|on_contact(stomper)|Called on the parent node when the object is contacted (except air) with a `stomper` (a player)|
+|on_kick(logical_position, is_stomped)|Called when the object is contacted (direction is irrelevant) with a `stomper`. (a player) `logical_position` is the position of the stomper in the last frame. `is_stomped` refers to the player approaching the object from the air. This function is best used with shells and alike.|
 
 ---
 
