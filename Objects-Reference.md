@@ -21,7 +21,7 @@ Objects have some shared essential properties to make them work and move and stu
 |enter_death_barrier()|Called when the object falls out of bounds towards the bottom of the screen. `queue_free()` should be called for almost every object here.|
 |on_appear()|**REPLACES** the appear animation when the object spawns out of a block, (brick or ?) generator or alike. Check **DummySpawner** to animate again.|
 
-Subentries:
+# Subentries:
 
 - [🧠 "AI"s](#-ais)
 - [😈 Enemies](#-enemies) WIP
