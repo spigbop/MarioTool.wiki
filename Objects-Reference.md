@@ -7,8 +7,6 @@ Entries:
 
 ---
 
----
-
 ## 🧠 "AI"s
 
 Object AIs are simple `Node` scripts that make their *parent node* move, die, bounce and much more! Simply create a new child node to your object with an AI script and call spawn on the parent node's script.
@@ -17,8 +15,6 @@ Object AIs are simple `Node` scripts that make their *parent node* move, die, bo
 - [🚶 Patrolling AI](#-patrolling-ai)
 - [⚽ Bounce AI](#-bounce-ai)
 - [🥾 Stompable AI](#-stompable-ai) WIP
-
----
 
 ### ⭐ Generic Defeat AI
 📂 res://scenes/objects/ai/generic_defeat.gd
@@ -43,8 +39,6 @@ Removes the object and spawns a fall effect along with a star effect when the ob
 |Function|Description|
 |-|-|
 |on_death(cause, speed)|Called after death effects are played but before the object is deleted on the parent node. Use `queue_free()` at the end to remove.|
-
----
 
 ### 🚶 Patrolling AI
 📂 res://scenes/objects/ai/patrol.gd
@@ -72,8 +66,6 @@ Makes parent move horizontally.
 |-|-|
 |on_turn()|Called on the parent node when the object turns.|
 
----
-
 ### ⚽ Bounce AI
 📂 res://scenes/objects/ai/bounce.gd
 
@@ -85,7 +77,7 @@ Makes things bounce. Fireballs, star powerups and various projectiles all use th
 |Bouncebox Name|`bounce`|Finds the element of type `Area2D` named as this variable. When the area collides the object bounces. Best suited to cover the object.|
 |Speed|3.75|Horizontal speed of the object. `+` Values go right, `-` Values go left|
 |Bounce Speed|1.6|Vertical speed of the object. Only positive values make sense.|
-|Gravity Multiplier|0.8|Intensity of.|
+|Gravity Multiplier|0.8|Intensity of constant downwards force applied to the object.|
 |Autostart|No|Automatically spawns the AI when object is ready. ⚠️ Most enemies don't use this to stay in air when not yet in the screen.|
 
 #### Functions
@@ -97,8 +89,6 @@ Makes things bounce. Fireballs, star powerups and various projectiles all use th
 |Function|Description|
 |-|-|
 |on_bounce()|Called when the object bounces.|
-
----
 
 ---
 
