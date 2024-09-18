@@ -42,7 +42,7 @@ Removes the object and spawns a fall effect along with a star effect when the ob
 #### Events
 |Function|Description|
 |-|-|
-|on_death(cause, speed)|Called after death effects are played but before the object is deleted. Use `queue_free()` at the end to remove.|
+|on_death(cause, speed)|Called after death effects are played but before the object is deleted on the parent node. Use `queue_free()` at the end to remove.|
 
 ---
 
@@ -56,11 +56,10 @@ Makes parent move horizontally.
 |-|-|-|
 |Turnbox Name|`turn`|Finds the element of type `Area2D` named as this variable. When the area collides the object turns. Best suited on the sides of the object.|
 |Hitbox Name|`hitbox`|Finds the `shape_offset` from the hitbox. Should be same size with the collider.|
-|Speed|1.0|Change current_speed if changing from code. `+` Values go right, `-` Values go left|
+|Speed|1.0|The speed of the object. `+` Values go right, `-` Values go left|
 |Flip When Turned|No|Flips the sprite when turned (ex: koopa troopas)|
 |Autostart|No|Automatically spawns the AI when object is ready. ⚠️ Most enemies don't use this to stay in air when not yet in the screen.|
-|shape_offset|3.0 pixels|Used to check if the turn is legitimate or not.|
-|current_speed|-|Change this to change speed in code.|
+|shape_offset|3.0 pixels|Used to check if the turn is legitimate or not. (Don't change, instead use `Hitbox Name`)|
 
 #### Functions
 |Function|Description|
@@ -71,17 +70,28 @@ Makes parent move horizontally.
 #### Events
 |Function|Description|
 |-|-|
-|on_turn()|Called when the object turns|
+|on_turn()|Called on the parent node when the object turns.|
 
 ---
 
 ### ⚽ Bounce AI
 📂 res://scenes/objects/ai/bounce.gd
 
+Makes things bounce. Fireballs, star powerups and various projectiles all use this ai.
+
 #### Properties & Variables
 |Variable|Default|Description|
 |-|-|-|
 |Bouncebox Name|`bounce`|Finds the element of type `Area2D` named as this variable. When the area collides the object bounces. Best suited to cover the object.|
+|Speed|3.75|Horizontal speed of the object. `+` Values go right, `-` Values go left|
+|Bounce Speed|1.6|Vertical speed of the object. Only positive values make sense.|
+|Gravity Multiplier|0.8|Intensity of.|
+|Autostart|No|Automatically spawns the AI when object is ready. ⚠️ Most enemies don't use this to stay in air when not yet in the screen.|
+
+#### Functions
+|Function|Description|
+|-|-|
+|spawn()|Starts the AI process.|
 
 #### Events
 |Function|Description|
@@ -95,13 +105,4 @@ Makes parent move horizontally.
 ## 🕹️ Player
 📂 res://scenes/objects/player.gd
 
-### Signals
 
-|Name|Description|
-|--------|--------|
-|just_ran_or_fired|Called when the player presses the RUN/FIRE action.|
-|just_jumped|Called when the player presses the JUMP action.|
-|just_ducked|Called when the player presses the DOWN action.|
-|just_got_up|Called when the player releases the DOWN action.|
-|got_hit|Called when the player recieves damage.|
-|powered_up|Called when the player powerups up. This does not include same powerup grabs|
