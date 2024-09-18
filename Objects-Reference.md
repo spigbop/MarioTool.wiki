@@ -12,7 +12,7 @@ Objects are 2D nodes (usually `RigidBody2D` or `Area2D`) that indicate a moving,
 
 Objects have some shared essential properties to make them work and move and stuff.
 
-#### Shared Functions
+### Shared Functions
 
 |Function|Description|
 |-|-|
@@ -149,7 +149,7 @@ Checks for generic player contact. Most Mario Bros. enemies respond to stomps, s
 ## 🍄 Powerups
 📂 res://scenes/objects/powerups/powerup.gd
 
-When attached to the object node, it becomes a pickable powerup for the player.
+Powerups are a special object with a fixed base script. When attached to the object node, it becomes a pickable powerup for the player.
 
 #### Properties & Variables
 |Variable|Default|Description|
