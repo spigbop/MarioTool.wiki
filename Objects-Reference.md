@@ -5,10 +5,10 @@
 Objects are 2D nodes (usually `RigidBody2D` or `Area2D`) that indicate a moving, active scene in a level. Objects consist mainly of:
 
 * A base script to control the object. (ex: goomba.gd) The collision layer changes for every type of object. The collision mask should contain 1 (Terrain) for most objects to collide with the terrain.
-* A Sprite2D or AnimatableSprite2D. AI scripts have built-in support for both types.
+* A `Sprite2D` or `AnimatableSprite2D` node. AI scripts have built-in support for both types.
 * A collision shape to collide with the tiles.
 * AI node(s) with their respective scripts attached. (ex: patrol_ai)
-* Area2D node(s) to connect AI signals. (ex: hitbox)
+* `Area2D` node(s) to connect AI signals. (ex: hitbox)
 
 Objects have some shared essential properties to make them work and move and stuff.
 
