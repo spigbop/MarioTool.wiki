@@ -19,6 +19,7 @@ Objects have some shared essential properties to make them work and move and stu
 |enter_spawn_area()|Called when the object enters the spawn area (the camera) or in simple words should spawn.|
 |exit_spawn_area()|Called when the object exits the spawn area (the camera) or in simple words should despawn. `queue_free()` should be called for projectiles here.|
 |enter_death_barrier()|Called when the object falls out of bounds towards the bottom of the screen. `queue_free()` should be called for almost every object here.|
+|on_appear()|**REPLACES** the appear animation when the object spawns out of a block, (brick or ?) generator or alike. Check **DummySpawner** to animate again.|
 
 Subentries:
 
@@ -151,16 +152,46 @@ Checks for generic player contact. Most Mario Bros. enemies respond to stomps, s
 
 Powerups are a special object with a fixed base script. When attached to the object node, it becomes a pickable powerup for the player.
 
-#### Properties & Variables
+### Properties & Variables
 |Variable|Default|Description|
 |-|-|-|
-|Tier|1|Tier of the powerup granted to the player. `0` is for `mario_small`, `1` is for `mario_big`, `2` is for `mario_fire`|
+|Tier|1 `mario_big`|Tier of the powerup granted to the player. `0` is for `mario_small`, `1` is for `mario_big`, `2` is for `mario_fire`|
 |Needs Super|No|If enabled and mario is small, the powerup will transform into a **Super Mushroom** instead. This works smart, if there already is at least one super mushroom in the scene, this is ignored.|
 |Mushrooms In Scene|`<Empty Array>`|Array of all the super mushroom powerups in the current scene.|
+
+### Functions
+|Functions|Description|
+|-|-|
+|despawn()|Proper way to kill powerups since they don't really work with Generic Defeat AI (I mean you could attach one but it won't act like a powerup lol.) This updates the `mushrooms_in_scene` property.|
 
 ---
 
 ## 🕹️ Player
 📂 res://scenes/objects/player.gd
 
+The player is a special object with a fixed base script. When attached to the object node, it becomes a controllable player.
 
+### Properties & Variables
+|Variable|Default|Description|
+|-|-|-|
+|speed_mult|1.0|Speed multiplier. Controlled by the running state.|
+|jump_mult|1.0|Jump strength multiplier. Controlled by the running state.|
+|accel_mult|1.0|Acceleration multiplier. More means the player will reach terminal velocity faster. Controlled by the running state.|
+|logical_position|x: 0.0, y: 0.0|Position of the player the last frame. (frame before the current frame)|
+|projectiles|`<Empty Array>`|Array that contains player thrown projectiles.|
+|is_throwing|No|Is true when the player is in the throwing projectile animation, false otherwise.|
+|grounded|?|Is true when the player is on the floor, false when otherwise.|
+|ducking|No|Is true when the player is currently ducking, false when otherwise.|
+|iframes|No|If true, the player is not able to get hurt (but can die).|
+|freeze|No|When enabled, the player cannot move.|
+
+### Functions
+|Function|Description|
+|-|-|
+|powerup_picker(tier)|Makes the player pick up the selected powerup. Powering down is **not possible**.|
+|set_powerup(tier)|Sets the player powerup state. Powering down is **possible**.|
+|hurt()|Hurts the player, reverting to a previous powerup state.|
+|lose_life()|Kills the player.|
+|force_jump()|Forces a jump to the player, ignores every condition.|
+|coin_picker()|Plays the coin picking sound. Yes, this is per player.|
+|is_running()|Returns weather or not the player is running or not.|
