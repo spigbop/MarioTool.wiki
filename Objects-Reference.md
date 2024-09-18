@@ -2,7 +2,7 @@ Entries:
 
 - [🧠 "AI"s](#-ais)
 - [😈 Enemies](#-enemies) WIP
-- [🍄 Powerups](#-powerups) WIP
+- [🍄 Powerups](#-powerups)
 - [🕹️ Player (Mario & Luigi)](#%EF%B8%8F-player) WIP
 
 ---
@@ -14,7 +14,7 @@ Object AIs are simple `Node` scripts that make their *parent node* move, die, bo
 - [⭐ Generic Defeat AI](#-generic-defeat-ai)
 - [🚶 Patrolling AI](#-patrolling-ai)
 - [⚽ Bounce AI](#-bounce-ai)
-- [🥾 Stompable AI](#-stompable-ai) WIP
+- [🥾 Stompable AI](#-stompable-ai)
 
 ### ⭐ Generic Defeat AI
 📂 res://scenes/objects/ai/generic_defeat.gd
@@ -114,6 +114,18 @@ Checks for generic player contact. Most Mario Bros. enemies respond to stomps, s
 |on_stomp()|Called on the parent node when the object is stomped (contacted from air) by a `stomper` (a player)|
 |on_contact(stomper)|Called on the parent node when the object is contacted (except air) with a `stomper` (a player)|
 |on_kick(logical_position, is_stomped)|Called when the object is contacted (direction is irrelevant) with a `stomper`. (a player) `logical_position` is the position of the stomper in the last frame. `is_stomped` refers to the player approaching the object from the air. This function is best used with shells and alike.|
+
+---
+
+## 🍄 Powerups
+📂 res://scenes/objects/powerups/powerup.gd
+
+#### Properties & Variables
+|Variable|Default|Description|
+|-|-|-|
+|Tier|1|Tier of the powerup granted to the player. `0` is for `mario_small`, `1` is for `mario_big`, `2` is for `mario_fire`|
+|Needs Super|No|If enabled and mario is small, the powerup will transform into a **Super Mushroom** instead. This works smart, if there already is at least one super mushroom in the scene, this is ignored.|
+|Mushrooms In Scene|<Empty Array>|Array of all the super mushroom powerups in the scene.|
 
 ---
 
