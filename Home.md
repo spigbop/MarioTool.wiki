@@ -14,8 +14,8 @@ The wiki is currently a work in progress.
        - [Generic Defeat AI](https://github.com/spigbop/MarioTool/wiki/Objects-Reference#-generic-defeat-ai)
        - [Patrolling AI](https://github.com/spigbop/MarioTool/wiki/Objects-Reference#-patrolling-ai)
        - [Bounce AI](https://github.com/spigbop/MarioTool/wiki/Objects-Reference#-bounce-ai)
-   - [Enemies](https://github.com/spigbop/MarioTool/wiki/Objects-Reference#-enemies) WIP
-   - [Powerups](https://github.com/spigbop/MarioTool/wiki/Objects-Reference#-powerups) WIP
-   - [Player (Mario & Luigi)](https://github.com/spigbop/MarioTool/wiki/Objects-Reference#-player) WIP
+   - [Enemies](https://github.com/spigbop/MarioTool/wiki/Objects-Reference#-enemies)
+   - [Powerups](https://github.com/spigbop/MarioTool/wiki/Objects-Reference#-powerups)
+   - [Player (Mario & Luigi)](https://github.com/spigbop/MarioTool/wiki/Objects-Reference#-player)
 - [Effects](https://github.com/spigbop/MarioTool/wiki/Effects-Reference) WIP
 - [Music](https://github.com/spigbop/MarioTool/wiki/Music-Reference) WIP
