@@ -47,7 +47,7 @@ Removes the object and spawns a fall effect along with a star effect when the ob
 #### Properties & Variables
 |Variable|Default|Description|
 |-|-|-|
-|Hitbox Name|`hitbox`|Finds the `shape_offset` from the hitbox. Should be same size with the collider.|
+|Hitbox Name|`hitbox`|Finds the element of type `Area2D` named as this variable. This area is used for receiving damage. Also finds the `shape_offset` from the hitbox. Should be same size with the collider.|
 |Fireballable|Yes|Player thrown fireballs kill this object.|
 |Starman|Yes|Star powerup kills this object. Recommended to always stay enabled.|
 |Shellable|Yes|Thrown shells kill this unit. And yes, shells are shellable.|
