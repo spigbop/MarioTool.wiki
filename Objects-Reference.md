@@ -188,10 +188,11 @@ The player is a special object with a fixed base script. When attached to the ob
 ### Functions
 |Function|Description|
 |-|-|
-|powerup_picker(tier)|Makes the player pick up the selected powerup. Powering down is **not possible**.|
-|set_powerup(tier)|Sets the player powerup state. Powering down is **possible**.|
 |hurt()|Hurts the player, reverting to a previous powerup state.|
 |lose_life()|Kills the player.|
 |force_jump()|Forces a jump to the player, ignores every condition.|
 |coin_picker()|Plays the coin picking sound. Yes, this is per player.|
+|powerup_picker(tier)|Makes the player pick up the selected powerup. Powering down is **not possible**.|
+|set_powerup(tier)|Sets the player powerup state. Powering down is **possible**.|
+|set_powerup_collisions(powerup_tier)|Small Mario and ducking Mario have smaller hitboxes. A `true` value enables a small hitbox and a `false` value enables a big hitbox.|
 |is_running()|Returns weather or not the player is running or not.|
