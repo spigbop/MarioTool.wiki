@@ -177,13 +177,13 @@ The player is a special object with a fixed base script. When attached to the ob
 |speed_mult|1.0|Speed multiplier. Controlled by the running state.|
 |jump_mult|1.0|Jump strength multiplier. Controlled by the running state.|
 |accel_mult|1.0|Acceleration multiplier. More means the player will reach terminal velocity faster. Controlled by the running state.|
-|logical_position|x: 0.0, y: 0.0|Position of the player the last frame. (frame before the current frame)|
 |projectiles|`<Empty Array>`|Array that contains player thrown projectiles.|
 |is_throwing|No|Is true when the player is in the throwing projectile animation, false otherwise.|
 |grounded|?|Is true when the player is on the floor, false when otherwise.|
 |ducking|No|Is true when the player is currently ducking, false when otherwise.|
 |iframes|No|If true, the player is not able to get hurt (but can die).|
 |freeze|No|When enabled, the player cannot move.|
+|~~logical_position~~|x: 0.0, y: 0.0|Deprecated, use `CollisionLogic.get_logical_position()` instead.|
 
 ### Functions
 |Function|Description|
