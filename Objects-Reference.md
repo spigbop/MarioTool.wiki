@@ -102,6 +102,7 @@ Makes things bounce. Fireballs, star powerups and various projectiles all use th
 |Bounce Speed|1.6|Vertical speed of the object. Only positive values make sense.|
 |Gravity Multiplier|0.8|Intensity of constant downwards force applied to the object.|
 |Autostart|No|Automatically spawns the AI when object is ready. ⚠️ Most enemies don't use this to stay in air when not yet in the screen.|
+|shape_offset|3.0 pixels|Used to check if the turn is legitimate or not. (Don't change, instead use `Bouncebox Name`)|
 
 #### Functions
 |Function|Description|
