@@ -75,6 +75,7 @@ Makes parent move horizontally.
 |Hitbox Name|`hitbox`|Finds the `shape_offset` from the hitbox. Should be same size with the collider.|
 |Speed|1.0|The speed of the object. `+` Values go right, `-` Values go left|
 |Flip When Turned|No|Flips the sprite when turned (ex: koopa troopas)|
+|Can Fly|No|If enabled, when spawned, the `gravity_scale` of the parent node is not set to `1.0`.
 |Autostart|No|Automatically spawns the AI when object is ready. ⚠️ Most enemies don't use this to stay in air when not yet in the screen.|
 |shape_offset|3.0 pixels|Used to check if the turn is legitimate or not. (Don't change, instead use `Hitbox Name`)|
 
