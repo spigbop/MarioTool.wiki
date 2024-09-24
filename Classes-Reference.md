@@ -3,7 +3,7 @@
 
 ## Enums
 | Enum | Values | Description |
-|-|-|
+|-|-|-|
 | DIRECTION | NORTH, SOUTH, WEST, EAST, PLAYER | PLAYER finds direction that faces the player. |
 | DIRECTION_H | WEST, EAST, PLAYER | |
 | DIRECTION_V | NORTH, SOUTH, PLAYER | |
